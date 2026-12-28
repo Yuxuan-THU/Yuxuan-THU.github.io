@@ -2,8 +2,6 @@
 title = "在这里填写文章标题"
 slug = "my-next-post"
 date = "2026-12-28"
-category = "随笔"
-tags = ["生活"]
 summary = "一句话介绍这篇文章。"
 draft = true
 +++
